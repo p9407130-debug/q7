@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main() { 
+    int num1, num2;
+    printf("input of num1: ");
+    scanf("%d", & num1);
+    printf("input of num2: ");
+    scanf("%d", & num2);
+    num1 = num1 + num2;
+    num2 = num1 - num2;
+    num1 = num1 - num2;
+    printf("after swapping: num1 = %d, num2 = %d\n", num1, num2);
+    return 0;
+}
+
+
+input of num1: 3
+input of num2: 7
+after swapping: num1 = 7, num2 = 3
